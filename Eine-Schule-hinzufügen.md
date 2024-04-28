@@ -15,19 +15,23 @@ Stelle sicher, dass [Node.js und npm](https://nodejs.org/en/download) auf deinem
    ![image](https://github.com/alessioC42/lanis-mobile-autoconfig/assets/84250128/9976b3bd-bc09-4361-972d-197b2faea3b6)
 
 4. **Projekt im Editor öffnen:**
-   Öffne das Projekt in deinem bevorzugten Editor ([VScode](https://code.visualstudio.com/) oder [WebStorm](https://www.jetbrains.com/webstorm/)).
+   Öffne das Projekt in deinem bevorzugten Editor (bsp. [VScode](https://code.visualstudio.com/) oder [WebStorm](https://www.jetbrains.com/webstorm/)).
    ![image](https://github.com/alessioC42/lanis-mobile-autoconfig/assets/84250128/92dee869-801c-4ea5-bc57-ea0495bd4045)
 
+6. **in die richtige directory wechseln**
+   ```
+   cd lanis-mobile-api
+   ```
+
 5. **Notwendige Module installieren:**
-   Führe den Befehl `npm i` aus.
+   Führe den Befehl `npm install` aus.
 
 6. **Projekt ausführen:**
    Starte das Projekt mit dem Befehl `npm run dev`.
+   In der Konsole siehst du eine URL, auf der die API automatisch bei code-änderungen aktualisiert wird. 
 
 7. **Schule hinzufügen:**
-   Bearbeite die Datei `src/school_config.js`. Deine Änderungen werden sofort übernommen. Teste die API mit der folgenden URL:
-   ```url
-   http://<<<server>>>/substitutions/<<<schulID>>>?stufe=<<<jahrgangsstufe>>>&klasse=<<<klasse>>>
+   Bearbeite die Datei `src/endpoints/filterGenerate.ts`. Deine Änderungen werden sofort übernommen. Teste die API am besten mit einem REST client wie Insomnia.
 
 8. **Änderungen committen:**
     Commite deine Änderungen entweder direkt im Editor oder über GitHub Desktop und pushe sie anschließend.
