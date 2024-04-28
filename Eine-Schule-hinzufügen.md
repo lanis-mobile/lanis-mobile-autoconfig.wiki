@@ -31,7 +31,7 @@ Stelle sicher, dass [Node.js und npm](https://nodejs.org/en/download) auf deinem
    In der Konsole siehst du eine URL, auf der die API automatisch bei code-änderungen aktualisiert wird. 
 
 7. **Schule hinzufügen:**
-   Bearbeite die Datei `src/endpoints/filterGenerate.ts`. Deine Änderungen werden sofort übernommen. Teste die API am besten mit einem REST client wie Insomnia.
+   Bearbeite die Datei `src/endpoints/filterGenerate.ts`. Deine Änderungen werden sofort übernommen. Teste die API am besten mit einem REST client wie Insomnia oder direkt über das SwaggerUI im Browser. 
 
 8. **Änderungen committen:**
     Commite deine Änderungen entweder direkt im Editor oder über GitHub Desktop und pushe sie anschließend.
